@@ -34,7 +34,7 @@ Printer used: Bambu Lab A1 with AMS (for multi-colour).
 
 | Label | Qty | Part | Material | Print settings | STL (Rev1.0) |
 |:-----:|:---:|------|----------|----------------|--------------|
-| a | 1 | Case | PETG, single colour | Print upright, Supports on | [vMix-IO-Case-Rev1.0.stl](stl/vMix-IO-Case-Rev1.1.stl) |
+| a | 1 | Case | PETG, single colour | Print upright, Supports on | [vMix-IO-Case-Rev1.1.stl](stl/vMix-IO-Case-Rev1.1.stl) |
 | b | 1 | Lid | PETG, dual colour | Print face down, supports off | [vMix-IO-Lid-Rev1.0.stl](stl/vMix-IO-Lid-Rev1.0.stl) |
 | c | 1 | Motherboard plate | PETG, single colour | Print face down, supports off | [vMix-IO-Plate-Rev1.0.stl](stl/vMix-IO-Plate-Rev1.0.stl) |
 | d | 4 | Pins | PETG, single colour | Print pointing up, supports off | [vMix-IO-Pin-Rev1.0.stl](stl/vMix-IO-Pin-Rev1.0.stl) |
